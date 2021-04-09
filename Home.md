@@ -23,7 +23,7 @@ Este sitio web es una colección de los mejores recursos de piratería digital. 
 - [cartoons-and-anime](docs/cartoons-and-anime)
 - [comics-and-manga](docs/comics-and-manga)
 - [books-and-magazines](docs/books-and-magazines)
-- [academics](docs/academics)
+- [academics](academics.md)
 - [courses](docs/courses)
 - [documentaries](docs/documentaries)
 - [audiobooks](docs/audiobooks)
