@@ -1,4 +1,5 @@
-- [Usenet](https://en.wikipedia.org/wiki/Usenet) - Usenet es un sistema de discusión distribuido en todo el mundo disponible en computadoras.
+[Usenet](https://en.wikipedia.org/wiki/Usenet) es un sistema de discusión distribuido en todo el mundo, disponible en computadoras.
+
 - [Grupo de noticias de Usenet](https://en.wikipedia.org/wiki/Usenet_newsgroup) - Un grupo de noticias de Usenet es un repositorio generalmente dentro del sistema de Usenet, para los mensajes enviados por muchos usuarios en diferentes ubicaciones usando Internet.
 - [r/Usenet](https://www.reddit.com/r/Usenet) - Una comunidad próspera dedicada a ayudar a los usuarios nuevos y antiguos a comprender y usar Usenet.
 - [Introducción a usenet -/r/usenet wiki](https://www.reddit.com/r/usenet/wiki/index)
