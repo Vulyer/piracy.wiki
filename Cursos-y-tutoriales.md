@@ -1,0 +1,39 @@
+- [FreeTutorials.eu](https://www.freetutorials.eu/) - Muchos cursos de Udemy gratuitos; Tiene detector de Adblock.
+- [Tablero de tutoriales de GFXDomain.net](http://forum.gfxdomain.net/forums/others-tutorials.42/) - Foro con tutoriales gratuitos para diseño gráfico, principalmente a través de hosts de archivos premium pero algunos torrents.
+- [tpget](https://github.com/0x6a73/tpget) - Herramienta de descarga de Tutorialspoint.
+- [Lanzamientos de 0 días](https://0dayreleases.com/category/video-tutorial/) - Lanzamientos de 0 días para juegos, tutoriales en video, programas de televisión y más.
+- [CG Persia Forum](https://cgpersia.com/) - EBooks, tutoriales y cursos.
+- [CGPeers](https://www.cgpeers.com/) - Libros electrónicos, cursos y capacitaciones.
+- [Coderprog](https://coderprog.com/) - Cursos, capacitaciones y libros para desarrolladores entre algunos libros relacionados con tutoriales.
+- [CourseClub](https://courseclub.me/) - CourseClub ofrece cursos que puede descargar (p. ej. Lynda, Pluralsight, CBG Nuggets y más).
+- [CourseHunter](https://coursehunters.net/) - Tutoriales gratuitos y video tutoriales.
+- [Desire Course](https://desirecourse.net/) - Descarga los cursos premium de Udemy de forma gratuita.
+- [DownDuck](https://downduck.eu/video-tutorials/) - Varios videos tutoriales para desarrolladores.
+- [DownTurk.eu](https://downturk.eu/video-tutorials/) - Tutoriales para desarrolladores y otras cosas relacionadas con libros electrónicos.
+- [Ebizcourses.com](https://ebizcourses.com) - Un sitio de membresía que comparte todos los cursos MMO de grandes autores de todo el mundo, todo en un solo lugar.
+- [eLearning](https://www.torontopubliclibrary.ca) - Cisco, Mango, HSTalks y otros cursos de libros electrónicos gratuitos.
+- [ForCoder.su](https://forcoder.su/) - Cursos y tutoriales relacionados con la codificación.
+- [FreeCourseLab](https://freecourselab.com/) - Descarga los cursos de pago de Udemy gratis.
+  - [Espejo](https://www.freecoursesonline.me/)
+- [FreeCourseSite.com](https://freecoursesite.com/) - Ofrece cursos de Udemy gratuitos.
+- [freecoursesite.us](https://freecoursesite.us/) - Descarga todos los cursos y tutoriales pagos de Udemy gratis.
+- [FreeCourses](http://freecoursesite.com/) - Alternativa a freetutorials.us, proporciona un servicio similar.
+- [Foro FTU](https://ftuforum.com/) - Foro para libros electrónicos, cursos y tutoriales de Udemy.
+- [Gigacourse](https://gigacourse.com/) - Gigacourse ofrece cursos de codificación.
+- [NulledPremium](https://nulledpremium.com/) - Gráficos pagados, temas, complementos, música gratis - Gráficos premium, temas, complementos, música gratis.
+- [O’Reilly](http://www.oreilly.com/?cmp=af-npa--home_cj_11246204_7018660) - Una plataforma para descargar libros, revistas y tutoriales de forma gratuita.
+- [s10 BitDownload](http://s10.bitdownload.ir/Learning.2/) - Tutoriales, Udemy y otros.
+- [ScanLibs](https://scanlibs.com/) - Proporciona Android, Ensamblador, Libros, C y otros cursos.
+- [La página de libros en línea](http://digital.library.upenn.edu/books/) - Podrá acceder a más de 35,000 libros electrónicos gratuitos desde este sitio, impulsado por la Universidad de Pensilvania.
+- [TutsGalaxy](https://tutsgalaxy.com/) - Cursos y tutoriales gratuitos.
+- [udemy-dl](https://github.com/r0oth3x49/udemy-dl) - Secuencia de comandos de descarga de cursos de Udemy.
+- [udemy-downloader-gui](https://github.com/FaisalUmair/udemy-downloader-gui) - Una aplicación de escritorio multiplataforma (Windows, Mac, Linux) para descargar los cursos de Udemy.
+- [Tut4dl](https://tut4dl.com/) - Descarga tutoriales y cursos de capacitación de muchos MOOC pagos, con categorías que van desde Cocina hasta Criptografía.
+- [Skillshare-DL](https://github.com/K-E-N-W-A-Y/Skillshare-DL) - Descargar cursos de Skillshare.
+- [Skillshare-downloader](https://github.com/kallqvist/skillshare-downloader) - Descargar cursos de Skillshare.
+- [Skill-Share-Crawler --- DL](https://github.com/tharyckgusmao/Skill-Share-Crawler---DL) - Rastreador para descargar videos de la plataforma de SkillShare Suport Automatic auth and Manual.
+- [Haxnode](https://haxnode.com/) - Reemplazo para TutsGalaxy, aprende los fundamentos de HTML5 y CSS3.
+- [BookFlare](https://bookflare.org/) - Reemplazo de TutsGalaxy, aprende los fundamentos de HTML5 y CSS3.
+- [Traning Circle](https://trainingcircle.in/) - (EN-US) - Codificación, inversión y otros tutoriales.
+- [coursera-dl](https://github.com/coursera-dl/coursera-dl) - Script para descargar videos de Coursera.org y nombrarlos.
+- [edx-dl](https://github.com/coursera-dl/edx-dl) - Una herramienta simple para descargar conferencias en video de edx.org y otros sitios de openx.
