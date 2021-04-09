@@ -27,12 +27,12 @@ Este sitio web es una colección de los mejores recursos de piratería digital. 
 - [courses](docs/courses)
 - [documentaries](docs/documentaries)
 - [audiobooks](docs/audiobooks)
-- [music-and-podcasts](docs/
-- [movies-and-tv-shows](docs/
+- [music-and-podcasts](docs/music-and-podcasts)
+- [movies-and-tv-shows](docs/movies-and-tv-shows)
 - [sports](docs/sports)
 - [games](docs/games)
 - [software](docs/software)
-- [creative-assets](docs/
+- [creative-assets](docs/creative-assets)
 
 ### Fuentes: 
 - [torrents](docs/torrents)
@@ -41,10 +41,10 @@ Este sitio web es una colección de los mejores recursos de piratería digital. 
 - [discord](docs/discord)
 - [irc](docs/irc)
 - [telegram](docs/telegram)
-- [dc-plus-plus](docs/
+- [dc-plus-plus](docs/dc-plus-plus)
 - [iptv](docs/iptv)
 
-### Miscelánea: [
+### Miscelánea:
 - [browser-extensions](docs/browser-extensions)
 - [userscripts](docs/userscripts)
 - [paywalls](docs/paywalls)
