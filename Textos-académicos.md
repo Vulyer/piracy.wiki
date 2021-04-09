@@ -1,5 +1,3 @@
-Volver a la [página principal](home)
-
 - [All IT eBooks](http://www.allitebooks.com/) - Una gran base de datos de enlaces directos y gratuitos para libros electrónicos de TI y programación.
 - [forcoder](https://forcoder.su/) - Libros electrónicos y aprendizaje electrónico para programación.
 - [it-ebooks](http://it-ebooks.info) - Amplia selección de libros electrónicos de TI gratuitos y de código abierto.
