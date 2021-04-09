@@ -15,8 +15,8 @@ Este sitio web es una colección de los mejores recursos de piratería digital. 
 ## Navegar
 
 ### Info: 
-- [Principal](docs/home)
-- [Legal](docs/legal)
+- [Principal](home)
+- [Legal](../docs/legal)
 - [Seguridad](docs/security)
 
 ### Tipo de contenido:
