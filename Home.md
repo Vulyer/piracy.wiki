@@ -12,51 +12,6 @@
 
 Este sitio web es una colección de los mejores recursos de piratería digital. Te ayudará a comenzar tu viaje pirata. 
 
-## Navegar
-
-### Info: 
-- [Principal](home)
-- [Legal](../docs/legal)
-- [Seguridad](docs/security)
-
-### Tipo de contenido:
-- [cartoons-and-anime](docs/cartoons-and-anime)
-- [comics-and-manga](docs/comics-and-manga)
-- [books-and-magazines](docs/books-and-magazines)
-- [academics](academics.md)
-- [courses](docs/courses)
-- [documentaries](docs/documentaries)
-- [audiobooks](docs/audiobooks)
-- [music-and-podcasts](docs/music-and-podcasts)
-- [movies-and-tv-shows](docs/movies-and-tv-shows)
-- [sports](docs/sports)
-- [games](docs/games)
-- [software](docs/software)
-- [creative-assets](docs/creative-assets)
-
-### Fuentes: 
-- [torrents](docs/torrents)
-- [usenet](docs/usenet)
-- [direct-downloads](docs/direct-downloads)
-- [discord](docs/discord)
-- [irc](docs/irc)
-- [telegram](docs/telegram)
-- [dc-plus-plus](docs/dc-plus-plus)
-- [iptv](docs/iptv)
-
-### Miscelánea:
-- [browser-extensions](docs/browser-extensions)
-- [userscripts](docs/userscripts)
-- [paywalls](docs/paywalls)
-- [file-sharing](docs/file-sharing)
-- [cloud-storage](docs/cloud-storage)
-- [media-centre-applications](docs/media-centre-applications)
-- [alt-google](docs/alt-google)
-- [tools](docs/tools)
-- [misc](docs/misc)
-- [dead](docs/dead)
-
-
 ## Espejos
 
 Repositorios espejo:
