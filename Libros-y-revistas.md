@@ -1,0 +1,96 @@
+- [Guía para copiar contenido de Kindle a PDF usando Calibre](https://www.reddit.com/r/Piracy/comments/bm837l/guide_to_copy_kindle_content_to_pdf_using_calibre/)
+- [Complementos de eliminación de DRM de Calibre 2019 - Eliminar DRM de libros electrónicos con Calibre](https://medium.com/@angeldan1989/calibre-drm-removal-plugins-2019-remove-ebook-drm-with-calibre-4ec9c07cae80) - DeDRM guía de eliminación de DRM con Calibre.
+- [La guía a prueba de idiotas para descargar libros electrónicos de IRC](https://www.removeddit.com/r/Piracy/comments/2oftbu/guide_the_idiot_proof_guide_to_downloading_ebooks/) - Publicado por /u/Servaplur.
+- [BookStack](https://www.bookstackapp.com/) - BookStack es una plataforma sencilla, autohospedada y fácil de usar para organizar y almacenar información.
+- [Ubooquity](http://vaemendis.net/ubooquity/) - Ubooquity es un servidor doméstico gratuito para tu biblioteca de cómics y libros electrónicos.
+- [COPS](https://github.com/seblucas/cops) - Calibre OPDS (y HTML) - PHP Server: alternativa ligera basada en web al servidor de contenido Calibre/Calibre2OPDS para servir libros electrónicos (epub, mobi, pdf, etc. .).
+- [b-ok](http://b-ok.xyz/) - Biblioteca de libros electrónicos gratuita.
+- [Blog del aprendiz Alf](https://apprenticealf.wordpress.com/) - Todo lo que siempre quiso saber sobre DRM y libros electrónicos pero tuvo miedo de preguntar.
+- [Calibre](https://calibre-ebook.com/) - Herramienta de gestión para ebooks.
+- [Calibre-Web](https://github.com/janeczku/calibre-web) - Aplicación web para navegar, leer y descargar libros electrónicos almacenados en una base de datos de Calibre.
+- [Motor de búsqueda personalizado](https://cse.google.com/cse?cx=000661023013169144559:a1-kkiboeco) - Motor de búsqueda personalizado de Google específicamente para libros electrónicos.
+- [Explorando más de 1.800 servidores de libros electrónicos de Calibre](https://blog.chrisbonk.ca/2018/12/knowledge-is-power-exploring-over-1800.html?m=1) - Publicación de blog que detalla cómo usar Shodan para encontrar servidores de libros electrónicos Calibre.
+- [DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) - Herramientas DeDRM para libros electrónicos.
+- [ReadAnyBook](https://readanybook.com/) - Lectura en línea gratuita.
+- [PDF Giant](http://pdf-giant.com/) - Varias categorías de archivos PDF descargables.
+- [MagazineLib](https://magazinelib.com/) - PDF gratuitos y revistas electrónicas interactivas.
+- [Ebook 3000](http://ebook3000.com/) - Varias revistas.
+- [FlipHTML5](http://fliphtml5.com/explore) - Revistas internacionales.
+- [magazinesdownload.org](https://magazinesdownload.org/) - Revistas alojadas en sitios de alojamiento de archivos rápidos y gratuitos.
+- [ABook](http://abook.ws/) - Uno de los indexadores de búsqueda de libros más antiguos.
+- [BinSearch](http://binsearch.info/) - Motor de búsqueda binario de Usenet que se puede utilizar para libros electrónicos y otras cosas.
+- [EBook Bike](https://ebook.bike/) - Otro indexador de búsqueda que afirma ser el "más grande" de Internet.
+- [EBookEE](https://ebookee.org/) - Tecnología, Base de datos, Java y muchas otras categorías.
+- [FreeBookSpot](http://www.freebookspot.es/) - Similar a eBookEE.
+- [GingaDaddy](http://www.gingadaddy.com) - Un grupo de noticias de Usenet para libros electrónicos. (necesita iniciar sesión)
+- [oznzb](https://www.oznzb.com) - Otro motor de búsqueda de libros electrónicos.
+- [PDFDrive](https://www.pdfdrive.com/) - PDF Drive es su motor de búsqueda de archivos PDF.
+- [A través de la búsqueda de Google](http://www.google.com/cse/home?cx=000661023013169144559:a1-kkiboeco) - Configuración predeterminada de sitios web indexados para buscar cómics.
+- [r/DHExchange](https://reddit.com/r/DHExchange/) - Comercio de PDF / eBooks.
+- [Libros Kindle gratuitos de Amazon](https://www.amazon.com/b/?_encoding=UTF8&camp=1789&creative=9325&linkCode=ur2&node=2245146011&tag=freeblog022-20&linkId=BNRPUFVEMRQP2NRR) - Los mejores libros gratuitos para descargar.
+- [Authorama](https://www.authorama.com/) - Este sitio de libros de dominio público tiene una amplia variedad de libros electrónicos gratuitos, de Lewis Carroll, Emerson, Kafka y más.
+- [AvaxHome](https://avxhm.se/) - Películas, libros electrónicos y más.
+  - [Espejo](https://avxhome.in/ebooks)
+- [Baen](http://www.baen.com/catalog/category/view/s/free-library/) - Puede descargar libros electrónicos en HTML, RTF y para Palm, Microsoft Reader, Psion y Window CE.
+- [Bartleby](http://www.bartleby.com/ebook/) - Si bien Bartleby cobra por algunos títulos, tiene una tienda de libros electrónicos gratuita aquí.
+- [Bibliomania](http://www.bibliomania.com/) - Encontrarás más de 2.000 textos clásicos de bibliomania, además de guías de estudio, material de referencia y más.
+- [BitSpyder](https://www.bitspyder.net/) - E-Learning, tutoriales y capacitaciones.
+- [BookBoon](http://bookboon.com/) - La editorial más grande del mundo de literatura educativa en línea.
+- [BookSC](https://booksc.xyz/) - (bloqueado en algunos países) - Z-Library es una de las bibliotecas en línea más grandes del mundo que contiene más de 4.800.000 libros y 75.300.000 artículos.
+- [BookStack](https://www.bookstackapp.com/) - BookStack es una plataforma sencilla, autohospedada y fácil de usar para organizar y almacenar información.
+- [BookYards](http://www.bookyards.com/) - Esta "biblioteca para el mundo" en línea tiene más de 17.000 libros electrónicos, además de enlaces a otras bibliotecas digitales.
+- [Boundless](https://www.boundless.com/) - Libros de texto y materiales de estudio en línea asequibles.
+- [Calibre Web](https://github.com/janeczku/calibre-web) - Aplicación web para navegar, leer y descargar libros electrónicos almacenados en una base de datos de Calibre.
+- [COPS](https://github.com/seblucas/cops) - Calibre OPDS (y HTML) - PHP Server: alternativa ligera basada en web al servidor de contenido Calibre / Calibre2OPDS para servir libros electrónicos (epub, mobi, pdf, etc. .).
+- [DailyLit](http://www.dailylit.com/) - Obtenga descargas gratuitas enviadas a su correo electrónico por medio de RSS.
+- [eBookLobby](http://www.ebooklobby.com/) - Aquí encontrará libros perdidos de autoayuda, pasatiempos y de referencia, además de ficción para niños y más.
+- [eLearning](https://www.torontopubliclibrary.ca) - Cisco, Mango, HSTalks y otros cursos de libros electrónicos gratuitos.
+- [FeedBooks](http://www.feedbooks.com/publicdomain) - Proporciona millones de libros de dominio público.
+- [FicSave](http://ficsave.xyz/) - Un descargador de fanfiction en línea de código abierto.
+- [Libros electrónicos gratuitos](http://www.free-ebooks.net/) - Además de buscar temas como biografía, ficción de fans, juegos, historia o tutoriales, también puede enviar su propio libro electrónico.
+- [freebookspot.es](http://www.freebookspot.es/) - Varios libros electrónicos gratuitos.
+- [FreeComputerBooks](http://freecomputerbooks.com/) - Libros electrónicos de cosas como Computación, Notas de clase, Matemáticas, Tutoriales, Programación y Libros técnicos.
+- [FreeTechBooks](http://www.freetechbooks.com/) - Descargue libros de ciencias de la computación, ingeniería y programación, libros de texto y apuntes de conferencias gratuitos.
+- [GetFreeEBooks](http://www.getfreeebooks.com/) - Este sitio web tiene libros electrónicos gratuitos en categorías que van desde escritura hasta medio ambiente, ficción y negocios, además de características y reseñas.
+- [Globusz](http://www.globusz.com/) - No hay límites en la cantidad de libros gratuitos que puede descargar en este sitio de publicación en línea.
+- [Gutenberg](http://www.gutenberg.org/wiki/Main_Page) - Proyecto Gutenberg fue el primero en ofrecer libros electrónicos gratuitos y, en la actualidad, tiene más de 60.000 títulos gratuitos en stock.
+- [¿Cómo puedo eliminar DRM de mis libros electrónicos?](Https://github.com/apprenticeharper/DeDRM_tools/blob/master/FAQs.md#so-how-can-i-remove-drm-from-my-ebooks ) - Las herramientas DeDRM proporcionan una gran cantidad de preguntas frecuentes y scripts o herramientas para eliminar DRM en libros electrónicos.
+- [iBiblio](http://www.ibiblio.org/) - Encuentre archivos, libros electrónicos, tutoriales, libros de idiomas y más en iBiblio.
+- [Archivo de Internet](https://archive.org/details/texts) - Más de 15 millones de libros y textos gratuitos.
+- [Issuu](https://issuu.com/): permite a los usuarios cargar y distribuir sus publicaciones en todo el mundo.
+- [KnowFree](http://knowfree.tradepub.com/) - Acceda a investigaciones, documentos técnicos, informes, estudios de casos, revistas y libros electrónicos gratuitos.
+- [LeanPub](https://leanpub.com/) - eBooks sobre lenguajes de programación como JavaScript, C #, PHP o Ruby y guías.
+- [LibGen](http://gen.lib.rus.ec/) - El sitio web ahora tiene una aplicación que le permite buscar en su base de datos y descargar los libros a través de su aplicación de escritorio.
+  - [Espejo 1](http://gen.lib.rus.ec/)
+  - [Espejo 2](https://libgen.rs/)
+  - [espejo 3](http://libgen.lc/)
+- [LibriVox](https://librivox.org/) - Otra plataforma más que ofrece una descarga gratuita de audiolibros en todo el mundo.
+- [ManyBooks](http://manybooks.net/) - Puede realizar una búsqueda avanzada, escribir un título o autor, buscar categorías o seleccionar libros por idioma, desde el finlandés al búlgaro, al catalán y al sueco.
+- [Myanonamouse](http://www.myanonamouse.net/login.php?returnto=%2F) - Más de 2 millones de torrents. Requiere registro.
+- [NZBIndex](https://nzbindex.com/search/?q=Lynda.+Com&age=&max=25&minage=&sort=agedesc&minsize=&maxsize=&dq=&poster=&hidespam=0&hidespam=1&more=0) - Ejemplo de búsqueda para " Lynda .com ". - entiendes la idea.
+- [OnlineProgrammingBooks](http://www.onlineprogrammingbooks.com/) - Ofrece libros acerca de desarrollo de aplicaciones móviles, programación, informática, diseño web, ingeniería de software, tecnología de la información, redes y bases de datos.
+- [Cultura abierta](http://www.openculture.com/free_ebooks) - Ofrece más de 800 libros electrónicos gratuitos para su Kindle, iPad / iPhone, computadora, teléfono inteligente y eReader.
+- [Biblioteca abierta](https://play.google.com/store/books/collection/topselling_free) - Almacenamiento gratuito de libros electrónicos de Gooel.
+- [Planet PDF](http://www.planetpdf.com/free_pdf_ebooks.asp) - Planet PDF ha puesto a disposición títulos clásicos como Anna Karenina y Frankenstein de forma gratuita.
+- [ReadAnyBook](https://readanybook.com/) - Lectura gratuita de libros electrónicos en línea.
+- [Leer biblioteca impresa](http://www.readprint.com/) - Ofrece novelas y poemas gratuitos.
+- [Starry.com](http://www.starry.com/free-online-novels/index.htm) - Estas novelas y antologías se actualizaron por última vez en 2006, pero aún encontrarás una interesante selección de artículos en línea y novelas digitales.
+- [TehParadox](http://www.tehparadox.co/) - Aplicaciones, libros electrónicos, juegos y más.
+- [TheGeeks](https://thegeeks.click/) - Tutoriales de libros electrónicos en su mayoría de Udemy, pero no limitados a eso.
+- [Twirpx](https://www.twirpx.com/) - (RU) - Ficción / no ficción, libros en varios idiomas.
+- [BookTracker](https://booktracker.org/) - (RU) - Colecciones de libros, discusiones y torrents + IRC.
+- [Z-Lib.org](https://z-lib.org/) - Programación y eBooks educativos.
+- [dlfeb](http://dlfeb.com/) - Un sitio web que descarga libros electrónicos de AvaxHome.
+- [GoBooDo](https://github.com/vaibhavk97/GoBooDo) - Un programa de código abierto que descarga de libros de Google con soporte proxy.
+- [2020ok](http://2020ok.com)
+- [Abundant Hope Holy Books](http://krishnamurti.abundanthope.org)
+- [AMORC](https://www.rosicrucian.org/texts)
+- [Búsqueda personalizada de Google de Amosqu](https://cse.google.com/cse%3Fcx=011394183039475424659:5bfyqg89ers)
+- [Despertar de la intuición](http://www.awakening-intuition.com/ebooks.html)
+- [Fuentes de libros electrónicos ocultos de WiLd](https://justpaste.it/WiLdOccultEbooks) - Fuente de libros electrónicos constantemente actualizada para descargas directas, páginas de fuentes de libros electrónicos, rastreadores e imanes relacionados con cosas de libros electrónicos.
+- [LazyLibrarian](http://gitlab.com/LazyLibrarian/LazyLibrarian) - LazyLibrarian es un programa para seguir a los autores y obtener metadatos para todas tus necesidades de lectura digital.
+- [ahhdw](http://ahhdw.com) - Un lugar para libros electrónicos científicos.
+- [ebookbb](http://ebookbb.com) - Otro lugar más para varios libros electrónicos, incluidos los libros electrónicos científicos.
+- [Hpaudiobooks.club](http://hpaudiobooks.club)
+- [Scrdownloader](http://scrdownloader.com/) - Descargar documentos y libros .pdf de Scribd
+- [xfmro77i3lixucja](http://xfmro77i3lixucja.tor2web.xyz) 
