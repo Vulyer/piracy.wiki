@@ -1,0 +1,471 @@
+---
+título: Películas y Series
+sidebar_label: películas y series
+---
+
+- [Stremio](https://www.stremio.com/) - Solución todo-en-uno. Descubre/busca películas y series, las transmite en el momento y busca subtítulos automáticamente. Se puede usar sin registrarse.
+
+- [TVRaven](https://www.onetvraven.pro/) - Gran colección de TV, interfaz de usuario amigable.
+- [WatchSeries](http://dwatchseries.to/) - Series de TV, múltiples enlaces/copias de seguridad a diferentes hosts de transmisión.
+- [TVBox](https://tvbox.ag/) - TV/Películas, sitio fácil de navegar, múltiples enlaces/copias de seguridad a diferentes hosts de transmisión.
+- [enx265](https://enx265.com/): una comunidad dedicada a cargar sólo películas y programas de TV codificados en H265.
+- [r/freefolk](https://www.removeddit.com/r/freefolk) - Transmisiones para nuevos episodios de Game of Thrones.
+- [r/ProshotMusicals](https://www.removeddit.com/r/ProShotMusicals) - Subreddit para todas aquellas personas obsesionadas con el teatro que quieren que se vean proshots en lugar de bootlegs.
+- [castnow](https://github.com/xat/castnow) - Castnow es una utilidad de línea de comandos que se puede utilizar para reproducir archivos multimedia en su dispositivo Chromecast.
+- [iNFekt](https://infekt.ws/) - Una aplicación de visualización de texto que ha sido cuidadosamente diseñada en torno a su tarea principal: ver y presentar archivos NFO.
+- [SceneLinkList](https://www.scenelinklist.com/) - SceneLinkList es un proyecto iniciado para mostrar y compartir tantos enlaces de la escena y warez como sea posible.
+- [480MKV](https://480mkv.com) - Vídeos, películas y programas de televisión de tamaño pequeño.
+- [enx265](https://enx265.com/): una comunidad dedicada a cargar solo películas y programas de TV codificados en H265.
+- [TheTrove](https://thetrove.net/) - The Trove es un sitio web sin fines de lucro dedicado al archivo de contenido y la preservación a largo plazo de juegos de rol.
+- [fullmoviesandtv multireddit](https://www.removeddit.com/user/Wiggly_Poop/m/fullmoviesandtv/) - Multireddit de todos los subreddits enumerados a continuación.
+  - [r/1080pMoviesOnline](https://www.removeddit.com/r/1080pMoviesOnline)
+  - [r/BestOfStreamingVideo](https://www.removeddit.com/r/BestOfStreamingVideo)
+  - [r/fullcartoonsonyoutube](https://www.removeddit.com/r/fullcartoonsonyoutube/)
+  - [r/FullLengthFilms](https://www.removeddit.com/r/FullLengthFilms/)
+  - [r/fullmovierequest](https://www.removeddit.com/r/fullmovierequest/)
+  - [r/FullMoviesDailyMotion](https://www.removeddit.com/r/FullMoviesDailyMotion)
+  - [r/Fullmoviesonvimeo](https://www.removeddit.com/r/Fullmoviesonvimeo/)
+  - [r/fullmoviesonyoutube](https://www.removeddit.com/r/fullmoviesonyoutube/)
+  - [r/fulltvshowsonvimeo](https://www.removeddit.com/r/fulltvshowsonvimeo/)
+  - [r/fulltvshowsonyoutube](https://www.removeddit.com/r/fulltvshowsonyoutube/)
+- [at.my TV](http://at-my.tv/) - Calendario de TV, Guía de episodios de TV, Listados de programas de TV.
+- [DuckieTV](http://schizoduckie.github.io/DuckieTV/?from=duckie.tv&/) - Un calendario personalizado que rastrea los programas que te gustan/fav.
+- [Enlaces de descarga de guiones](https://gointothestory.blcklst.com/script-download-links-9313356d361c?gi=3903aa2fdebf) - Más de 100 guiones puestos a disposición por estudios y empresas de producción.
+- [Script Slug](https://www.scriptslug.com/) - Explora cientos de guiones.
+- [¡Springfield! Springfield!](Https://www.springfieldspringfield.co.uk/) - Base de datos de transcripciones de películas para iOS y Android.
+- [Cómo conseguir todo en Netflix](https://www.removeddit.com/r/NetflixViaVPN/comments/4z5fiq/how_to_get_everything_on_netflix_not_only_the_us/d6t00gv) - Publicado por/u/huldre99.
+- [La guía de codificación](https://encoding-guide.neocities.org/) - Guía detallada sobre la codificación de vídeo.
+- [Cómo transmitir películas, TV, anime y deportes en línea](https://www.removeddit.com/r/FREEMEDIAFUCKYEAH/comments/9q11kg/how_to_stream_movies_tv_anime_sports_online/) - Gran lista de/u/nbatman.
+- [Transmisión de medios pirateados en 2019 (seedbox + Sonarr + Plex)](https://ryanlue.com/posts/2019-03-29-paying-money-to-steal-movies) - Pagar dinero para robar películas y música En Internet.
+- [Episodios](https://github.com/guptachetan1997/Episodes) - Programas de televisión autohospedados. Seguimiento y recomendación de episodios.
+- [Desglose de las convenciones de nomenclatura de video, la tasa de bits y la calidad. También se cubre: conversión de mkv a mp4](https://www.reddit.com/r/Piracy/wiki/guides/video_quality_and_types_of_releases)
+- [Sitios de transmisión](https://streamingsites.com/) - Lista de los mejores sitios de transmisión gratuitos y premium para películas y programas de televisión.
+
+## Descubrimiento de contenido
+
+- [Lista de Remux de BluRay 2160p](https://docs.google.com/spreadsheets/d/1qU8E0JT9JQk_BaBCxZS79tn7YmUyY4XBEpHPm3j16jI/edit#gid=1007191598) - Lista completa de todos los remuxes de 2160p disponibles.
+- [Flox](https://github.com/devfake/flox) - Flox es una lista de observación de películas, series y anime alojada por sí mismo.
+- [IMDb](https://www.imdb.com/) - Encuentra películas, programas de televisión, celebridades y más.
+- [JustWatch](https://www.justwatch.com/) - En JustWatch puedes averiguar dónde ver tus películas y series de televisión favoritas.
+- [Letterboxd](https://letterboxd.com/) - Tu vida en el cine, la red social para los amantes del cine.
+- [MetaCritic](https://www.metacritic.com) - Sitio web que agrega reseñas de productos multimedia: álbumes de música, videojuegos, películas, programas de televisión y, anteriormente, libros.
+- [Movieo](https://movieo.me/) - Descubre, organiza y realiza un seguimiento de más de 250.000 películas.
+- [nulled.cc](https://www.nulled.cc/) - Warez Scripts y un foro para recursos adicionales relacionados con la piratería.
+- [popular-movies](https://github.com/sjlu/popular-movies) - Intenta crear una lista de películas populares basada en una serie de heurísticas.
+- [SIMKL](https://simkl.org/?gi=f7bbecee5cd0) - Similar a traktv pero ofrece una aplicación de Chrome para Netflix.
+- [Squawkr.io](https://www.squawkr.io/) - Envía notificaciones cuando las películas están disponibles para descargar.
+- [Trakt.tv](https://trakt.tv/) - Una plataforma que hace muchas cosas, pero principalmente realiza un seguimiento de los programas de televisión y las películas que miras.
+- [TVmaze](https://www.tvmaze.com/) - TVmaze es una comunidad de amantes de la televisión y colaboradores dedicados que discuten y ayudan a mantener la información de televisión en la web.
+- [¿Cuál es mi película?](Https://www.whatismymovie.com/) - Búsqueda de películas impulsada por IA. "Usa tus propias palabras o busca con títulos, actores, directores, géneros, etc. Encontramos películas para que las veas".
+- [WhereYouWatch](https://whereyouwatch.com/latest-reports/) - Sigue las próximas películas y recibe alertas por correo electrónico cuando estén en línea como descarga o transmisión, pirateadas o a la venta.
+- [Flickmetrix](https://flickmetrix.com/) - Motor de búsqueda de bases de datos de películas con filtrado de disco/Netflix/Prime.
+- [dvdsreleasedates.com](https://www.dvdsreleasedates.com/) - La información más reciente sobre los nuevos lanzamientos de Blu-ray y DVD.
+- [Simkl](https://simkl.com/) - scrobbler de Películas y series similar a Trakt.tv.
+- [tastedive.com/](https://tastedive.com/) - Un motor de recomendaciones que te ayuda a explorar música, películas, programas de TV, libros, autores, juegos y podcasts
+
+## Transmisión (streaming)
+
+- [Streaming Multireddit](https://www.reddit.com/user/nbatman/m/streaming/) - Reddit con todo tipo de enlaces de transmisión.
+- [Streamlink](https://streamlink.github.io/) - Una utilidad CLI que canaliza transmisiones de video desde varios servicios a un reproductor de video.
+  - [Streamlink-Twitch-GUI](https://github.com/streamlink/streamlink-twitch-gui) - Un navegador Twitch.tv multiplataforma para Streamlink.
+  - [Streamlink-Portable](https://github.com/streamlink/streamlink-portable) - Una versión portátil de Streamlink para Windows.
+- [Cómo transmitir películas, TV, anime y deportes en línea](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index) - Gran lista de u/nbatman
+- [r/MovieStreamingSites](https://www.reddit.com/r/MovieStreamingSites/) - Reddit, sitios de transmisión aleatoria.
+- [HD MultiredditHD](https://www.reddit.com/user/nbatman/m/streaming2/) - Subreddit alternativo curado por/u/nbatman.
+- [YMovies](https://ymovies.tv/) - Diseño único, servidor HD con hosts adicionales, buenas velocidades, YIFY y otras versiones (+ torrents).
+- [M4UFree.TV](http://m4ufree.tv/) - Diseño único, servidor HD con respaldo y hosts adicionales.
+- [Movie123](http://movie123.club/) - Diseño único, servidor HD con respaldo y hosts adicionales.
+- [Streamlord](http://www.streamlord.com/) - Diseño único, servidor HD (subtítulos).
+- [FlixGo](https://flixgo.net/) - Diseño único, servidor HD, muy buenas velocidades.
+- [123Movies](https://123movies.website/) - Diseño básico del sitio de transmisión, servidor HD con hosts adicionales. Anteriormente HDFlix.
+- [¡Sí! Películas](https://yesmovies.to) - Diseño básico del sitio de transmisión, servidor HD con hosts adicionales.
+- [Spacemov](http://spacemov.io/) - Diseño básico del sitio de transmisión, servidor HD, sólo algunas películas tienen hosts adicionales.
+- [HDOnline](https://www1.hdonline.eu) - Diseño básico del sitio de transmisión, servidor HD con hosts adicionales.
+- [Películas n.°1](https://www1.1movies.is) - Vea películas en línea de forma gratuita en calidad HD sin descargarlas ni registrarse.
+- [AZMovies](https://azmovies.xyz/) - AZMovies es su mejor fuente para ver películas en línea, con películas de alta calidad de 1080p, puede transmitir en cualquier momento.
+- [Arabseed](https://arabseed.tv/) - (AR) - Compras en línea de una gran selección en Digital Music Store.
+- [Mejor transmisión gratuita](https://www.bestfreestreaming.com/) - Otro sitio de transmisión que califica los servicios de transmisión.
+- [CMoviesHD](https://www2.cmovieshd.bz) - Diseño básico del sitio de transmisión, servidor HD con hosts adicionales.
+- [DP Stream](https://www.dpstream.net/) - Películas/Series/Animés a tu disposición en diferentes hosts.
+- [Daxiv Video](https://daxiv.com/) - Películas y programas de TV en línea o transmitidos directamente a tu televisor inteligente, consola de juegos, PC, Mac, dispositivo móvil, tableta y más. Principalmente contenido chino.
+- [FMOVIES](https://fmovies.to/) - ¡Simplemente un lugar mejor para ver películas en línea gratis!
+- [Filmz.cc](https://www.filmz.cc/) - Sitio web de transmisión en francés.
+- [Flixanity](https://flixanity.xyz/) - Mira películas y programas de televisión en línea. Mire desde dispositivos como iOS, Android, PC, PS4, Xbox One y más. El registro es 100% gratuito y sencillo.
+- [PELÍCULAS HD](https://hdm.to/) - Mira películas gratis en línea en 1080p en HDM.to - Transmite y descarga las últimas películas HD en línea de forma gratuita sin registrarte.
+- [HDEUROPIX](https://topeuropix.net/) - Transmisión gratuita de películas HD en línea con subtítulos. Películas completas. Transmisión de series de TV populares. Ver HD gratis en topeuropix.net.
+- [HDO](https://hdo.to/) - Vea películas HD en línea de forma gratuita las últimas películas y series de televisión sin registrarse en hdonline.to.
+- [INDOXXI](https://indoxxi.cx/) - Estrenos de películas.
+- [KStreaming](https://www.k-streaming.tv/) - Transmisión de películas y transmisión en serie gratuita.
+- [LookMovie](https://lookmovie.ag/) - (`necesita adblocker`) - Mira películas y programas de televisión gratis en 1080p y 720p. Cada hora se agregan nuevas películas y episodios.
+- [MKVHub](https://www.mkvhub.com/) - MkvHub es el mejor sitio web para descargar películas y programas de TV WEB-DL HDRip BluRay de 720p, 1080p de alta calidad con un único enlace de descarga directa.
+- [Nox](https://nox.tv/) - Filme, HD-Filme, 3D-Filme, Serien und Spiele - Noticias. Reporteros sin fronteras.
+- [PelisPedia](https://www.pelispedia.tv/) - (es-do) - Películas y programas de televisión.
+- [Qwemovies](https://www3.qwemovies.com/) - Vea películas HD en línea gratis y descargue las últimas películas sin registrarse en qwemovies.to.
+- [Rainierland](https://rainierland.is/) - Hogar oficial de rainierland - sin anuncios y solo buenas películas.
+- [Series9](https://www2.series9.io/) - Motor de búsqueda de películas y programas de televisión (incluidos animes).
+- [Soap2day](https://www.soap2day.com/) - Diseño único, muy buenas velocidades, servidor HD con subtítulos.
+- [Sokrostream.vip](https://sokrostream.vip/) - Películas 2019 · Películas 2018 · Acción · Ciencia-Ficción · Comédie · Horreur · Rapport.
+- [Solarmovie](https://solarmoviez.ru/) - Vea películas en línea y vea series de televisión en línea en Solarmovie sin registrarse.
+- [StreamCR](https://scr.cr/) - Vea películas y series de televisión en línea de forma gratuita. ¡Transmite episodios de Game of Thrones, Breaking Bad, Stranger Things y más!
+- [ShareMania.US](http://sharemania.us/) - (_insecure_) - HDTV, videos musicales HD, 1080i, 720p, programas de TV en vivo.
+- [StreamCouch](https://www2.streamcouch.com/) - Vea gratis la transmisión de películas más reciente indexada a medida que aparecen en línea, en alta calidad HD.
+- [Streamcomplete](https://streamcomplet.me/) - Streaming gratuit des films en VF, Regarder les meilleurs sélections des films completa en versión francesa a voir online.
+- [TakiART](https://www.takiartmovies.ga/) - Vea y descargue las últimas películas de Hollywood de forma gratuita.
+- [Time2Watch](https://time2watch.in/) - Películas, series y mangas en streaming y descarga gratuita para PC, iPhone, iPad y teléfonos inteligentes autres.
+- [Tubeninja](https://tubeninja.net) - Descargador de audio y video todo en uno que no requiere instalación.
+- [VF-Streaming](https://www.vf-stream.org/) - (FR) Vea las mejores películas, series y manga en transmisión HD gratuita sin suscripción en VF Stream. Venga y descubra las últimas películas completas en francés. 
+- [Vidcloud](https://vidcloud.icu/) - Diseño básico del sitio de transmisión, servidor HD con hosts adicionales.
+- [VodLocker](https://vodlocker.tv/) - Hogar oficial de vodlocker - sin anuncios y solo buenas películas.
+- [VoirFilms.ws](https://ww6.voirfilms.ws/) - (FR) Transmisión de películas, descarga, dvdrip, gratis.
+- [WatchFree](https://watchfree.at/) - Vea películas en línea gratis. Vea sus películas y series de televisión favoritas en calidad HD en watchfree.to + putlocker.
+- [cine.to](https://cine.to/) - Siéntese y relájese mientras mira el cine más nuevo o su película favorita de forma gratuita. Solo cine.to & chill.
+- [cinebloom](https://www2.cinebloom.com) - Acción Aventuras Animación Biografía Comedia Crimen Documental Drama Familia Fantasía Historia Terror Música Musical Misterio Romance Ciencia ficción Deporte Thriller Guerra Western.
+- [eMule Island.ru](https://www2.emule-island.ru/) - (FR/RU) - Sitio de descarga gratuita, descarga películas completas, series, libros electrónicos, espectáculos, documentales y mucho más, en uptobox, 1fichier.
+- [libertyVF](https://ww1.libertyvf.org/)
+- [onemov](https://onemov.net/) - Películas Full HD en línea gratis.
+- [YourPTFlixMovies](https://yourptflixmovies.com/) - Un foro dedicado a compartir o hablar sobre cualquier material de transmisión.
+- [Movie-Forum](https://movie-forum.co/forum.php) - Foro para compartir enlaces de transmisión de películas y programas de televisión.
+- [filmyzilla1](https://filmyzilla1.com/genre/animation/) - Películas animadas en hindi.
+- [puretoons](https://puretoons.me/) - Películas animadas en hindi.
+- [deadtoonsindia](https://deadtoonsindia.ne) - Películas y programas de televisión animados en hindi.
+- [reelgood](https://reelgood.com/) - Proveedor legal de servicios múltiples para Netflix, Hulu & Co.
+
+### Streaming 1080p
+
+- [0123movies](https://www.0123moviesback.com/)
+- [CineBloom](https://www2.cinebloom.com/)
+- [Crackle](https://www.sonycrackle.com/out-of-region.html)
+- [Cyberflix](https://cyberflix.me/) - (Android) - Afirma estar 100% libre de virus y malware. Los enlaces de descarga directa son avbl.
+- [rastreador](https://crawler.to/)
+- [Daxiv](https://daxiv.com/)
+- [Fembed](https://fembed.com/)
+- [Goldesel.to](https://goldesel.to/) - Puedes ignorar la advertencia de Navegación segura de Google. Películas, programas de televisión y más desde hace más de 15 años.
+- [HD Europix](https://europixhd.net/)
+  - [Espejo](https://topeuropix.net/)
+- [KatmovieHD](https://katmoviehd.nl/) - Películas, programas de televisión y grupo para compartir.
+- [LeonFlix](https://leonflix.net/)
+- [MovieJagg](https://www.coolmoviejagg.pro/)
+- [MovieStreams](https://moviestreams.org/)
+- [OneMov](https://onemov.net/)
+- [OnMovies](https://onmovies.to/)
+- [StreamMango](https://streammango.com/)
+- [Streamplay.to](https://streamplay.to/)
+- [TeaTV](https://teatv.net/download/)
+- [TopEuroPix](https://topeuropix.net/)
+- [UWatchfree](https://www.uwatchfree.tv/)
+- [Verystream](https://verystream.com/)
+- [Videospider](https://videospider.in/)
+- [Vmovee](https://vmovee.ws/)
+- [Ymovies](https://ymovies.tv/)
+- [PSARips One](https://psarips.one/)
+- [BonsaidHD](https://bonsaihd.site/) - Calidad que importa, películas en hindi y Bollywood.
+- [Allostream](https://allostream.biz) - Programas y series de televisión.
+- [Annuaire-telechargement-ec](https://www.annuaire-telechargement.best/) - Películas, programas de televisión y series en alta calidad.
+- [Annuaire Telechargement](https://www.annuaire-telechargement.al/) - Películas y transmisión.
+- [Annuaire-telechargement-fr](https://www.annuaire-telechargement.fr/) - Transmisión de películas y TV en alta calidad.
+- [ATFUT](https://www.movies4you.ovh/) - Transmisión de películas y TV.
+- [DivxTOP](https://www.divxtop.com/) - Transmisión de películas y TV.
+- [DPSTREAM](https://www.dpstream.com)
+- [DPStreaming](https://dpstreaming.vip/)
+- [ETOPOP](https://www.etopop.fr/)
+- [Filmcomplet](https://wmw.filmcomplet.vip/)
+- [FilmStreamingg1](https://www.filmstreaming1.rip/film/aventure/)
+- [FilmStreaming1FV](https://www1.filmstreaming1vf.co/)
+- [FRStream](https://www.frstream.org)
+- [HDS-Streaming](https://www.hds-stream.to/)
+- [LibertyVF](https://www.libertyland.al/)
+- [N1Streaming](https://n1streamings.com/)
+- [Papystreaming](https://www.papy-streaming.fr/)
+- [Planet-Streaming1](https://wwvv.streaming-planet.com/)
+- [RareFilm](http://rarefilm.net/) - Películas raras a pedido. Descargue películas clásicas raras y seleccionadas, solicite películas clásicas.
+- [Rarefilmm](https://rarefilmm.com/) - ¡La cueva de las películas olvidadas!
+- [Radego](http://radego.com/rradego/)
+- [Serie-Streaming](https://www.guardaserie.tube/)
+- [Seriecomplete](https://w22.seriecomplete.com/series/)
+- [SKStream](https://launchpad.net/skstream)
+- [Streamcomplet](https://www.streamcomplet.page/fr/) - _a veces sin conexión_.
+- [Streaming-VOSTFR](https://vostfree.com/) - Programas de televisión y anime.
+- [StreamingDIVX1](https://StreamingDIVX1.com)
+- [Time2watch](https://time2watch.gg/) - _a veces sin conexión_.
+- [Voir-Films-Series](https://www.voirfilms.al/series/)
+- [VOSTFRSerie](https://vostfrserie.biz/)
+- [Wikiserie](https://www.wikiserie.biz/)
+- [Dramaday](https://dramaday.net/) - Un sitio web dedicado a películas basadas en drama y BSOs.
+- [Enthus1ast](http://enthus1ast.com/) - Comunidad para compartir películas.
+- [magellantv](https://www.magellantv.com/featured) - Vea miles de excelentes documentales en MagellanTV. Transmisión ilimitada, sin anuncios y transmisión 4K son excelentes razones para probar MagellanTV.
+- [HEVCBay](https://hevcbay.com/) - Proporciona películas.
+- [Películas x265](https://x265movies.co/) - Películas x265 ofrece películas y programas de TV.
+- [HugeWarez](http://hugewarez.net/movie/) - HugeWarez ofrece no solo películas, sino también programas de televisión y muchas otras cosas.
+- [MKVBee](https://mkvbee.com/) - Películas y programas de televisión de alta calidad.
+- [YourSerie](https://www.yourserie.com/) - Películas y programas de televisión de alta calidad.
+- [Crazy4tv](https://crazy4tv.com/)
+- [MoviesWBB](http://movieswbb.com/)
+- [GDriveDL](https://gdrivedl.com/) - Películas y programas de televisión a través de Google Drive.
+- [megaDDL](https://megaddl.co/) - megaDDL ofrece principalmente programas de televisión y películas.
+- [streamingita.live](https://streamingita.live/series/) - Otro servicio de transmisión de películas y series.
+- [solarmoviez.to](https://solarmoviez.to/)
+- [123movies.is](https://123movies.is/)
+- [dirtywarez.org](https://dirtywarez.org/cat/streaming)
+- [hdmovie8](https://hdmovie8.com/)
+- [hindimoviesonline](https://www.hindimoviesonline.club/)
+
+### Streaming 720p
+
+- [123GoMovies](https://123gomovies.net/)
+- [123Moviesuk](https://www.123moviesuk.to/)
+- [123NetflixPro](https://www2.123netflix.pro/)
+- [1movies](https://www1.1movies.is/)
+- [bmovies](http://bmovies.to/)
+  - [Espejo 1](https://bmovies.life/)
+  - [Espejo 2](https://bmovies.se/)
+  - [Espejo 3](https://bmovies.is/)
+- [CafeMovie](https://cafemovie.live/)
+- [ddlhub](https://ddlhub.xyz/)
+- [Flix555](https://flix555.com)
+- [Flixtor](https://flixtor.to/)
+- [Fmovies](https://fmovie.info) - ¡Simplemente un lugar mejor para ver películas en línea gratis!
+  - [Espejo 1](https://fmovies.se)
+  - [Espejo 2](https://fmovies.to)
+  - [Espejo 3](https://fmovies.is)
+- [Películas completas de YouTube](https://bestonlinestreamingsite.blogspot.com/2017/10/youtube-movies-to-watch-full-lenght.html)
+- [GOMovieshub](https://www.gomovieshub.se/)
+- [HackIMDb](https://hackimdb.com/)
+- [HDeuropix](https://hdeuropix.io/)
+- [HDVix](https://hdvix.com/)
+- [ILoveToWatch](https://ilovetowatch.online/)
+- [IWannaWatch](https://www.iwannawatch.is/)
+- [Khaanflix](https://khaanflix.com/)
+- [MegaDDL](https://megaddl.co) - Varias películas a través de Mega, 1Fitcher y otros servidores de archivos.
+- [Megadede](https://www.megadede.com/) - (ES) - Otro sitio de transmisión en español con programas de televisión y películas.
+- [Movidy](https://movidy.co/) - (ES) - Sitio web de transmisión en español de películas y series de televisión.
+- [MovieGlide](https://www.movieglide.com/)
+- [Movies24](https://movies24.top/)
+- [MovieZion](https://www.nicemoviezion.pro/)
+- [Niter](https://niter-movies.com/)
+- [pahe.in](https://pahe.in/) - Transmisiones a través de Uptostream, Google Drive o Mega.
+  - [Espejo](http://Pahe.me)
+  - [Espejo](http://pahe.ph)
+- [ProSpice](https://prospice.surge.sh/)
+- [Envíalo](https://sendit.gg/)
+- [SeriesFree](https://seriesfree.to/)
+- [SeriesTop](https://www.seriestop.net/index.php)
+- [Solarmoviez](https://solarmoviez.ru/)
+- [StreamAll](https://stream.allsprk.tv/)
+- [StreamDreams](https://streamdreams.org/)
+- [TFPDL](https://www.tfp.is/recent)
+- [TimeToWatch](https://www.timetowatch.video/)
+- [Tubi](https://tubitv.com/home)
+- [TVMovies](https://tvmovies.to/)
+- [TVZion](https://www.nicetvzion.pro/)
+- [ULMovies](https://ulmovies.com/)
+- [VidCloud](https://vidcloud.icu/)
+- [Vidlox](https://vidflox.me/)
+- [VipBox](https://www.vipbox.live/)
+- [WatchFree.ac](https://www3.watchfree.ac/watchfree.html)
+- [Watchfree.at](https://watchfree.at/watchfree.html)
+- [Watchfree.movie](https://www1.watchfree.movie/)
+- [WatchOnline.al](https://watchonline.al/)
+- [WawaCity](https://ww3.wawacity.ec) - Películas y series de televisión.
+- [XMovies8](https://xmovies8.ru/)
+- [¡Sí! Películas](https://yesmovies.to/)
+- [YesMovies.fun](https://yesmovies.fun/)
+- [ZMovies](https://zmovies.top/)
+- [Worldscinema](https://worldscinema.org/)
+- [Rarfilm](http://rarefilm.net/)
+- [xyztv.xyz](https://xyztv.xyz/) - Programas de televisión.
+- [ask4movie](https://ask4movie.co/) - (`necesita adblocker`) - Interfaz de usuario similar a Netflix. Transmita series y películas.
+- [Seriesvault](https://seriesvault.org/) - Serie de televisión que todos amamos.
+- [O2TvSeries.CO](https://o2tvseries.co/) - Descargue y transmita todas sus películas, series de TV y K-Dramas favoritos en alta calidad.
+- [OK.ru](https://ok.ru/videos/) - Videos legales y de otro tipo, calidad diferente, en su mayoría 720p.
+- [tuga.tv](https://tuga.tv/) - Sistema PLEX - Cine + Netflix + HBO + PrimeVideo + Disney + HULU
+- [mrpiracy](https://v1.mrpiracy.xyz/) - (`GeoIP block`) - Muchas películas y programas de televisión.
+
+### Transmisión compartida
+
+- [r/Movie_Club](https://www.removeddit.com/r/Movie_Club) - ¡Donde puedes reunirte con extraños y ver una gran película cada semana !.
+- [& chill](https://andchill.tv/) - Mira videos con otras personas, actúa como un servicio de transmisión de videos.
+- [ArconaiTV](https://www.arconaitv.us/) - Otra plataforma para compartir transmisiones con una interfaz de usuario agradable.
+- [CyTube](https://cytu.be/) - Plataforma de transmisión compartida basada en canales para visualización sincronizada de videos de YouTube y Google Drive.
+- [Netflix Party](https://chrome.google.com/webstore/detail/netflix-party/oocalimimngaihdkbihfgmpkcpnmlaoa/related) - Netflix Party es una extensión de Chrome para ver Netflix de forma remota con otros usuarios.
+- [sincronización](https://github.com/calzoneman/sync/) - Servidor Node.js y Cliente JavaScript/HTML para sincronizar medios en línea.
+- [SyncLounge](https://synclounge.tv/): herramienta de terceros que te permite ver Plex sincronizado con tus amigos/familiares, estés donde estés.
+- [watch2gether](https://www.watch2gether.com/) - Disfruta de Internet sincronizado con tus amigos. Vea videos, escuche música o vaya de compras en Watch2Gether.
+- [Cybergame.tv](https://cybergame.tv/) - Transmita contenido protegido por derechos de autor a través del protocolo rtmp.
+- [Kast es fácil de ver las fiestas](https://kast.gg) - Ver las fiestas de manera fácil. Comparte películas, programas de televisión, juegos y lo que quieras con más de 100 personas.
+- [rabb.it](https://rabb.it/) - ¡Pasa el rato y mira cosas con tus amigos en línea!
+- [Discord Go Live](https://support.discordapp.com/hc/en-us/articles/360040816151-Share-your-screen-with-Go-Live-Screen-Share) - Comparta su pantalla con Go Live directamente en Discord (hasta 50 personas).
+
+### Transmisión de TV paga
+
+- [Ustvgo](https://ustvgo.tv/) - Mira CBS, Comedy, Disney, Fox, HBO y muchos más.
+- [stagedork](http://stagedork.com/) - Canales populares de Boradway como Fox, HBO, Comedy, etc.
+- [Watchallyouwant](https://watchallyouwant.com/western/) - Mira programas de televisión, películas, televisión premium y más.
+
+## HDR/4k
+
+- [4k falso o real](https://4kmedia.org/real-or-fake-4k/) - Verifique si el sitio web proporciona una versión real o escalada, la lista se actualiza mensualmente, una alternativa es el [control predb](https://predb.me/?search=2160p+BluRay+x265).
+- [4k-hd.club](https://4k-hd.club/) - Sitio premium con la más alta calidad de películas 4K ULTRA HD.
+- [4K-HDR.org](https://4k-hdr.org/) - Descarga de películas HDR en 4K, películas en Blu-ray ultra hd HDR de 10 bits. Descarga películas rip HDR en 4K Ultra HD 2160P. 4K-HDR.ORG mejor sitio de formato 4K HDR.
+- [BeyondHD](https://beyond-hd.me/login) - (es necesario iniciar sesión) - Remuxes 4K y películas 4K.
+- [Blu-ray.world](https://blu-ray.world/) - Películas blu-ray originales en formato REMUX 4K, 3D, 1080P, 720P.
+- [HDSS](https://hdss.watch/)
+- [MoviesFiles](https://moviefiles.org/) - Archivos MKV de alta calidad que puede transmitir, p. Ej. vía MPV.
+- [nima4k](https://nima4k.org/) - Películas y programas de televisión a través de DDL.to y Rapidgator.
+- [PrivateHD](https://privatehd.to/) - (es necesario iniciar sesión) - HD, 4k Películas y programas de TV.
+- [Rarbg BD remux](https://rarbg.to/torrents.php?category=42;46&search=2160p&order=seeders&by=DESC) - Remuxes de Rarbg.
+- [UHDBits](https://uhdbits.org/) - (necesita iniciar sesión) - Programas de televisión y películas en HD, HDR y 4K.
+- [UHDMV.org](https://uhdmv.org/) - Descarga gratis, películas Ultra HD Bluray, Películas 4K, Películas HD, Películas Bluray, REMUX, 2160p, 1080p, 720p, Películas Ultra HD gratuitas.
+- [Zamunda](https://zamunda.net/catalogs/) - (necesita iniciar sesión) - HDR, 4 programas de televisión y películas.
+- [VidFlix](https://vidflix.net/) - Sin anuncios, películas limpias y programas de TV en alta calidad.
+- [Lanzamiento de Tigole](https://tigolerelease.blogspot.com/) - Películas de alta calidad, en su mayoría 1080 y 4k.
+- [nima4k](https://nima4k.org) - Una plataforma conocida para presentaciones, series y películas.
+- [FreeMovie4kOnline](https://www.freemovie4konline.com/) - Películas y programas de televisión de alta calidad.
+
+## Descargas
+
+- [5Movies](http://5movies.to/) - Gran colección que data de 1990.
+- [Solarmovie.fm](http://www.solarmovie.fm/) - o [Solarmovies.cc](https://solamovies.cc/) - Muchas películas y programas de televisión.
+- [WorldSrc](https://worldsrc.org) - Películas, software, aplicaciones, juegos, música e imágenes disponibles para descarga directa rápida + torrents.
+- [r/MovieStreamingSites](https://www.removeddit.com/r/MovieStreamingSites/) - Reddit, sitios de transmisión aleatoria.
+- [2TwoMovies](https://two-movies.net/) - Mira películas gratis en línea. TwoMovies es un servicio de video en línea gratuito que ofrece una gran colección de películas completas.
+- [5Movies](http://5movies.to/) - Vea películas en calidad FULL HD 1080/720p y las últimas series de televisión en línea de forma gratuita, descargue las últimas películas sin registrarse.
+- [8Putlocker](http://www1.8putlocker.com/) - Vea películas en HD en línea gratis, puede ver todas las películas aquí. Todas las series de televisión, dramas asiáticos, animes y dibujos animados.
+- [Afdah](http://afdah.to/) - Afdah es un raspador web codificado para rastrear e indexar sitios de películas en línea.
+- [BS.to](https://bs.to/) - (GER) - Sitio web alemán de videos bajo demanda para programas de televisión, dibujos animados y películas.
+- [CafeHulu](http://cafehulu.com/) - El mejor lugar para ver series de televisión y dibujos animados GRATIS.
+- [dokujunkies](https://dokujunkies.org) - Proporciona varias documentaciones, películas, etc. Los enlaces se comparten mediante la carga.
+- [FreeMoviez](https://freemoviesz.online/) - Mira películas gratis en línea.
+- [Los-Movies](http://los-movies.com/) - Puede transmitir películas de alta calidad y películas de cine sin ninguna redirección.
+- [M4UFree.TV](http://m4ufree.tv/) - Diseño único, servidor HD con respaldo y hosts adicionales.
+- [Movie4k](https://movie4k.io/) - Otra gran biblioteca de películas/TV.
+- [Primewire](http://www.primewire.is/) - ¡Películas gratis! ¡Guau!.
+- [Putlocker.onl](https://www3.putlocker.onl/) - Vea películas y series de TV gratis, vea episodios completos de series en línea gratis con calidad HD en Putlocker.
+- [Putlockerfreely](https://putlockerfreely.online/) - Mira tus películas favoritas en línea gratis en Putlocker. Descubra miles de películas más recientes en línea.
+- [Putlockeri](https://putlockeri.club/) - Mira tus películas favoritas en línea gratis en Putlocker.
+- [Putlockertv](https://www3.putlocker.onl/) - Vea películas y series de TV gratis, vea episodios completos de series en línea gratis con calidad HD en Putlocker.
+- [Sockshare](http://sockshare.ac/) - Gran biblioteca de películas/TV.
+- [SolarMovieHD](https://solarmoviehd.to/) - Vea películas en línea y vea series de televisión en línea en Solarmovie sin registrarse.
+- [Solarmovies](https://solamovies.cc/) - SolarMovie afirma ser la biblioteca más grande de películas y programas de televisión gratuitos.
+- [Streaming Multireddit](https://www.removeddit.com/user/nbatman/m/streaming/) - Reddit, sitios de transmisión aleatoria.
+- [TorrentDownloads.me](https://www.torrentdownloads.me/) - Es un índice serio que proporciona torrents a millones de usuarios cada mes.
+- [Viooz](https://vioozgo.org/) - (RU) - Descubre miles de películas, mira tus películas favoritas en línea de forma gratuita en VZM, Viooz.
+- [MX Player](https://www.mxplayer.in/) - Películas y bases de datos sobre películas, series de televisión y otros programas.
+- [Rapid Moviez (RMZ)](https://rmz.cr/) - Películas y programas de televisión.
+- [Películas a 60 fps](https://60-fps.org/) - Sitio ruso solo para películas a 60 fps.
+- [FilmXY](https://www.filmxy.one/) - ¡Descargue películas ilimitadas gratis en línea desde Filmxy con gran calidad! Aquí puede descargar películas en Bluray, 1080p, 720p, HD, HDTV, Web-dl, DvD-rip y más.
+
+## Sitios especializados
+
+- [Dramago](http://www.dramago.com/) - Películas/series de drama.
+- [WatchAsian](https://www2.watchasian.co/) - Extranjero.
+- [Layarkaca](http://layarkaca21.ru/) - Extranjero.
+- [DramaCool](http://www1.dramacoolfirst.com/) - Extranjero.
+- [Daxiv Video](https://daxiv.com/) - Principalmente contenido en chino.
+- [Film1k](http://www.film1k.com/la-bestia-uccide-a-sangue-freddo-1971.html) - Películas con desnudez.
+- [Club MST3k](http://www.club-mst3k.com/) - Cada episodio de MST3K.
+- [MioMio](http://www.miomio.tv/) - Programas de televisión asiáticos/anime.
+- [1Liberty](https://libertyvf.co/) - (fr-FR).
+- [6VoierFilms](https://www.voirfilms.mx/) - (fr-FR).
+- [CamVault](https://camvault.xyz/login.html)
+- [Cuevana2](https://www.cuevana2.com/) - Español.
+- [DaebakDrama](https://daebakdrama.com/) - Coreano.
+- [Danimados](https://danimados.com/) - Español.
+- [DPStream](https://www.dpstream.info/) - (fr-FR).
+- [Einthusan](https://einthusan.tv/intro/) - Extranjero.
+- [EmuleIsland](https://ww5.emule-island.ru/) - (fr-FR).
+- [Filmz.cc](https://www.tfarjo.cc/) - (fr-FR).
+- [K-Streaming](https://www2.k-streaming.tv/) - (fr-FR).
+- [KingsofHorror](https://www.youtube.com/user/TheKingsofHorror/) - YouTube Horror.
+- [MutantSorority](https://www.youtube.com/channel/UCWcF6KTn_sSSJ1AIj1bQmRg) - - YouTube Horror.
+- [Rulu](https://www.rulu.co/) - Serie YouTube Red.
+- [StreamComplete](https://streamcomplet.xyz/) - (fr-FR).
+- [Time2Watch](https://time2watch.in/) - (fr-FR).
+- [Mejores películas documentales](https://topdocumentaryfilms.com/) - Documentales.
+- [TromaMovies](https://www.youtube.com/channel/UC4O0LNYmaOczcSMHA_FE1Mw) - YouTube Horror.
+- [VFStream](https://www.vf-stream.org/) - (fr-FR).
+- [Videoneat](https://videoneat.com/) - Documentales/Películas científicas.
+- [¡WTvF!](Https://www.youtube.com/channel/UCgzOk7BrZ_REdrDXOhGIGqQ) - YouTube Grindhouse.
+
+## Hosts de terceros
+
+- [Vmovee](https://vmovee.me/)
+- [MovieJagg](https://www.coolmoviejagg.pro/)
+- [IWannaWatch](https://www.iwannawatch.is/)
+- [UWatchFree](https://www.uwatchfree.tv/) - VidPlayer, ViDeoZa.
+- [Oakmovies](http://oakmovies.com/) - NT, NY, NW.
+- [Vexmovies](http://vexmovies.org/) - NY, NW, MC-2.
+- [cine.to](https://cine.to/) - Vivo, Streamcloud, Flashx.
+- [cinebloom](https://www2.cinebloom.com)
+- [HDEUROPIX](https://topeuropix.net/) - Rapidvideo.
+- [openloadmovies.net](https://openloadmovies.net/)
+- [PELÍCULAS HD](https://hdm.to/) - Streamcherry.
+- [VodLocker](https://vodlocker.tv/)
+- [StreamCouch](https://www2.streamcouch.com/)
+- [Qwemovies](https://www3.qwemovies.com/)
+- [movies2k](http://www.movie2k.st) - Streamcloud, Rapidvideo, Upvid.
+- [xPau.se](http://xpau.se/) - Googledrive.
+- [Flixanity](https://flixanity.xyz/) - hls.22x.cartoonhd.pw (subtítulos).
+- [MegaShare](http://megashare9.su)
+- [XMovies8](https://xmovies8.ru/) - FServer, PTServer.
+- [IceFilms](http://www.icefilms.info/) - FileUpload.
+- [1Movies](http://1movies.nl) - FServer.
+- [WatchFullMovie](http://watchfullmovie.co)
+- [FMOVIES](https://www3.fmovies.to/) - MyCloud, RapidVideo.
+- [WatchFree](https://watchfree.at/) - FServer.
+- [pahe.in](https://pahe.in/) - Uptostream, Google Drive, Mega.
+- [megaDDL](https://megaddl.co/) - Mega, Go4up, 1Fichier, NitroFlare.
+
+## Extracción, transcodificación, conversión, codificación
+
+- [DVD Decrypter](http://dvddecrypter.org.uk/) - El espejo original no oficial de DVD Decrypter desde el 7 de junio de 2005.
+- [Máquina de extracción automática](https://b3n.org/automatic-ripping-machine/) - El A.R.M. (Máquina de extracción automática): detecta la inserción de un disco óptico, identifica el tipo de medio y realiza de forma autónoma la acción adecuada.
+- [DVDFab](https://www.dvdfab.cn/) - Herramienta de extracción de DVD/Blu-ray, uso alternativo AnyDVD HD.
+- [ffmpeg](https://ffmpeg.org/) - Una completa solución multiplataforma para grabar, convertir y transmitir audio y video.
+- [Handbrake](https://handbrake.fr/) - HandBrake es una herramienta para convertir videos de casi cualquier formato a una selección de códecs modernos y ampliamente compatibles.
+- [MakeMKV](https://www.makemkv.com/) - MakeMKV es su solución con un solo clic para convertir videos que posee en un formato libre y sin patentes que se puede reproducir en cualquier lugar.
+- [sickbeard_mp4_automator](https://github.com/mdhiggins/sickbeard_mp4_automator) - Convierta automáticamente archivos de video a un formato mp4 estandarizado con el etiquetado de metadatos adecuado para crear una biblioteca multimedia hermosa y uniforme.
+- [La guía de codificación](https://encoding-guide.neocities.org/) - Una guía detallada sobre la codificación de video.
+
+## Automatización
+
+- [Radarr](http://radarr.video/) - Una bifurcación de Sonarr para trabajar con películas al estilo Couchpotato.
+- [RadarrSync](https://github.com/Sperryfreak01/RadarrSync) - Sincroniza dos servidores Radarr a través de la API web.
+- [Sonarr](https://github.com/Sonarr/Sonarr) - Smart PVR para grupos de noticias y usuarios de BitTorrent.
+- [Pulsarr](https://github.com/roboticsound/Pulsarr) - Extensión del navegador para agregar películas a Radarr o Series 'a Sonarr mientras navega por IMDB o TVDB.
+- [traktarr](https://github.com/l3uddz/traktarr) - Script para agregar nuevas series y películas a Sonarr/Radarr según las listas de Trakt.
+- [Medusa](http://pymedusa.com/) - Administrador automático de biblioteca de videos para programas de televisión.
+- [SickBeard](http://sickbeard.com/) - La aplicación PVR definitiva que busca y administra sus programas de televisión.
+- [SickChill](http://sickchill.github.io/) - Un administrador de biblioteca de videos automático para programas de televisión.
+- [SickGear](https://github.com/SickGear/SickGear) - SickGear ha demostrado ser la bifurcación de TV estable más confiable del gran Sick-Beard para automatizar completamente el disfrute de la TV con innovación.
+- [SickRage](https://github.com/SiCKRAGE/SiCKRAGE) - Administrador automático de biblioteca de videos para programas de televisión.
+- [TV Overlord](http://www.tvoverlord.com/) - TV Overlord es una herramienta de línea de comandos semiautomática para descargar y administrar programas de TV de grupos de noticias o Bittorent.
+- [TVShows 2](http://tvshowsapp.com/) - TVShows es la forma más fácil de descargar sus programas favoritos automáticamente en su Mac.
+- [CouchPotato](http://couchpota.to/) - Descargue películas de forma automática, fácil y con la mejor calidad tan pronto como estén disponibles.
+- [Watcher](https://github.com/nosmokingbandit/Watcher3) - Watcher es un buscador y secuestrador automatizado de películas NZB y Torrent.
+- [Herramienta Snahp](https://github.com/Rawnly/snahp-tool) - Cliente para descargar películas de listas de snahp.
+- [Nefarious](http://lardbit.github.io/nefarious/) - Nefarious es una aplicación web que le ayuda a descargar películas y programas de televisión.
+- [MacGuffin](https://github.com/hwkns/macguffin) - Herramientas automatizadas para manejar los lanzamientos de películas de Scene y P2P.
+
+## Subtítulos
+
+- [Convertidor de subtítulos ASS/SSA a SRT](https://sorz.github.io/asstosrt-wasm/) - Codifica archivos ASS/SRT.
+- [Addic7ed](https://www.addic7ed.com/) - Subtítulos de calidad para programas de televisión y películas.
+- [HorribleSubs](https://horriblesubs.info/) - Programa para los próximos lanzamientos de Anime, Subs, IRC, Show Info.
+- [RenameThemSubs](https://github.com/Eshaan7/RenameThemSubs) - Cambie el nombre de los archivos de subtítulos según los nombres de los programas de televisión que se encuentran en un directorio.
+- [Subescena](https://subscene.com/) - Subtítulos de calidad para películas.
+- [WonderfulSubs](https://www.wonderfulsubs.com/) - ¡El mejor lugar en la web para todo lo relacionado con el anime !.
+- [CCExtractor](https://www.ccextractor.org/): una herramienta que analiza archivos de video y produce archivos de subtítulos independientes a partir de los datos de los subtítulos opcionales.
+- [Edición de subtítulos](https://github.com/SubtitleEdit/subtitleedit) - Un editor de código abierto y gratuito para subtítulos de video.
+
+### Automatización de subtítulos
+
+- [nzb-subliminal](https://github.com/caronc/nzb-subliminal) - Obtiene subtítulos para los videos que se proporcionan. También se puede integrar fácilmente en NZBGet y SABnzbd.
+- [Bazarr](https://github.com/morpheus65535/bazarr) - Bazarr es una aplicación que acompaña a Sonarr y Radarr. Administra y descarga subtítulos según sus requisitos.
+- [Descarga masiva de HorribleSubs](http://anonembed.xyz/horriblesubs/) - Sitio web de descarga de suscripciones masivas de 9anime.
+- [JustDubs](http://ww5.justdubs.me/) - Mira películas y anime doblados en inglés gratis en línea.
+- [SubScenes](http://subscene.com/) - Escena de subtítulos, proporciona subtítulos y herramientas.
+- [WonderfulSubs](http://www.wonderfulsubs.com/) - Subs y doblajes, sin anuncios, todavía en fase beta.
+- [autosub](https://github.com/agermanidis/autosub) - Utilidad de línea de comandos para la generación automática de subtítulos para cualquier archivo de video mediante reconocimiento de voz.
+- [vlsub](https://github.com/exebetche/vlsub) - Extensión VLC para descargar subtítulos de opensubtitles.org.
+- [ffsubsync](https://github.com/smacke/ffsubsync) - Sincroniza automáticamente los subtítulos con el video.
+- [Sublight.me](http://sublight.me/) - Descarga automática de subtítulos por lotes en una carpeta supervisada.
