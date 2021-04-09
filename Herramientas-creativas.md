@@ -1,0 +1,56 @@
+- [Obtener la fuente](https://www.getthefont.com/) - Busca fuentes gratuitas en GitHub.
+- [GFxtra](https://www.gfxtra.com/) - ¡Enlaces de descarga directa para gráficos, iconos, modelos 3D y más!
+- [GraphicEx](https://graphicex.com/) - Gráficos de stock / vectoriales, recursos de Photoshop / InDesign, fuentes y más.
+- [Cómo descargar fuentes pagas gratis](https://reddit.com/r/Piracy/comments/8tqfg6/how_to_download_paid_fonts_for_free/) - Publicación de /u/ Bebhio sobre cómo utilizar búsquedas inteligentes de Google para encontrar fuentes en línea.
+- [Tomato.to](https://tomato.to/) - Compatible con Shutterstock, Gettyimages, Adobestock, Fotolia, vectorstock, iStockphoto, PNGTree y PicFair.
+- [Web4Sync](https://web4sync.com/) - Foro con enlaces de descarga directa para desarrollo web, diseño gráfico, animación 3D y fotografía.
+- [CGPeers](https://www.cgpeers.com) - (requiere iniciar sesión) - Una gran plataforma no solo para gráficos.
+- [PixelPro.io](https://pixelpro.io/) - Proporciona gráficos gratuitos (y de pago) para streamers.
+- [GFXDomain](http://forum.gfxdomain.net/) - Foro de recursos y software de diseño gráfico.
+- [gallery-dl](https://github.com/mikf/gallery-dl) - Programa de línea de comandos para descargar galerías de imágenes y colecciones de varios sitios de alojamiento de imágenes.
+- [Kvraudio](https://www.kvraudio.com/plugins/newest) - Proporciona complementos y VST.
+- [VSTorrent](http://vstorrent.org) - Proporciona torrents basados en VST.
+- [Dezoomify](https://ophir.alwaysdata.net/dezoomify/dezoomify.html) - & [Source](https://github.com/lovasoa/dezoomify/) - Descarga imágenes ampliables.
+- [Downloader.la](https://downloader.la/) - Descarga imágenes y videos de varias plataformas como iStock, PicFair, Adobe Stock, alamy, shutterstock, LovePik, PicFair y otros proveedores.
+- [MyImgur](http://myimgur.eden.fm/) - La herramienta de captura y carga más útil que encontrará para computadoras con Windows.
+- [DroidIris +](https://apkpure.com/en/droidiris-image-search/org.droidiris) - (Android) - Busca y explora miles de imágenes en línea con esta magnífica y fluida galería 3D.
+- [GFX-Hub](https://gfx-hub.net/) - Descarga GFX y otras cosas.
+- [Cómo obtener fuentes pagas gratis](https://www.reddit.com/r/Piracy/comments/8tqfg6/how_to_download_paid_fonts_for_free/)
+
+## Audio
+
+- [1 Gabba.net](https://1gabba.pw) - Drum & Bass, Hardcore & Hardstyle, la mayoría de descargas a través de Rapidgator.
+- [albumdabster](https://albumdabster.com) - (necesita bloqueador de anuncios + GeoIP (VPN) - bloquear) - Mixtapes y otras cintas.
+- [Bestmusik6](https://bestmusik6.org) - (Tr) - Música Türkiye.
+- [BestDJmix](https://bestdjmix.com) - (necesita bloqueador de anuncios) - Los 100 mejores álbumes de Alemania, descarga principalmente a través de Turbobit.
+- [Livingelectro](http://www.livingelectro.com/) - Proporciona tecno y remezclas.
+- [Sonniss Monthly game audio](https://sonniss.com/gameaudiomonthly/)
+  - [Game Audio 2016](https://sonniss.com/gameaudiogdc2016/)
+  - [Game Audio 2017](https://sonniss.com/gameaudiogdc2017/)
+  - [Game Audio 2018](https://sonniss.com/gameaudiogdc18/)
+  - [Audio del juego 2019](https://sonniss.com/gameaudiogdc19/)
+- [Losssless-music.org](https://lossless-music.org/) - ¡Música lossless para todos!
+- [Balaton Sound también conocido como perfecto](https://per-fect.nl) - Escucha música en el sitio web o descarga las 100 mejores listas de reproducción.
+- [Mp3va.com](https://www.mp3va.com/browse) - Música gratis en su mayoría MP3.
+- [Mi MP3 gratis](https://my-free-mp3.net) - Motor de búsqueda de MP3, transmisión y descarga.
+- [RnBXclusive](https://rnbxclusive.online) - MP3 a través de varias fuentes.
+- [RockBox](https://rawkbawx.rocks/) - Un rastreador de música Metal.
+- [Plixid](https://plixid.com) - Parece funcionar junto con NovaFile, su propia página de Facebook y mucha música.
+- [trapadan](https://www.trapadan.com) - (necesita bloqueador de anuncios) - Música variada.
+- [LeakedAlbums](https://leakedalbums.org/) - Lanzamientos de nuevos álbumes.
+- [Alexdang](https://alexdang.info/) - MP3 y música lossless.
+- [mp3ogg](https://mp3ogg.ru/) - (Comprobación de GeoIP) - (RU) - Música rusa, electrónica, pop, rock, metal, jazz y listas de éxitos.
+- [Clubbers](https://clubbers.pl/) - (PL) - Música variada.
+- [NewAlbumReleases](https://newalbumreleases.net/) - Un gran lugar para la música, varios artistas y géneros.
+- [tut-audio](https://tut-audio.ru) - (RU) - Un sitio web ruso popular para obtener archivos MP3.
+- [MinimalFreaks](https://minimalfreaks.pw/) - Como dice la URL del sitio web, música minimalista.
+- [Xoamoelmosh Blogspot](https://yoamoelmosh.blogspot.com/) - Hardcore, Metal y Beatdown, etc.
+- [24Flac](https://24flac.net/) - Música FLAC que incluye .CUE.
+- [Orpheus](https://emetsbank.xyz/ops/) - Archivo de música para archivos MP3 principalmente.
+- [SongsLover](https://songslover.cam/) - Blog sobre música, proporciona MP3.
+- [FreshRemix](http://freshremix.ru/) - Un blog sobre MP3.
+- [NoData](https://nodata.tv/) - Otro blog más para MP3.
+- [ccMixter](https://ccmixter.org/) - MP3 DL.
+- [dig ccMixter](http://dig.ccmixter.org/dig) - Archivo para MP3.
+- [Archive.org Music Archive](https://archive.org/details/audio) - Repositorio público para archivar música.
+- [Efectos de sonido gratuitos para Videomaker](https://www.videomaker.com/downloads/free-sound-effects/)
