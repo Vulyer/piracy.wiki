@@ -37,13 +37,14 @@
 ## PC
 
 - [PCMYMJuegos](https://pcmymjuegos.com/) - (ES) - Sitio web en español para SteamWorkFixs y otras cosas. Mega, GDrive, MediaFire.
-- [Leeching Hell](http://home.deds.nl/~sirrobin/) - Sitio dedicado a lanzar juegos parcheados para jugar en LAN o VLAN
-- [Bzinho Games](https://bzinhoneverdies.blogspot.com/) - Lanzamientos de la escena warez.
+- [Leeching Hell](http://home.deds.nl/~sirrobin/) - Sitio dedicado a lanzar juegos parcheados para jugar en LAN o VLAN.
+- [Steamworks-Fix](https://online-fix.me/) - (RU) - Cracks para jugar copias piratas en Steam con amigos.
 - [CompucaliTV](https://www.compucalitv.com/juegos-pc) - (ES) - Juegos, video y más a través de Mega y otros.
-- [CS.Rin.RU](https://cs.rin.ru) - Servidores de juegos NoStream, reempaquetados y modificaciones. (Sitio en TOR: _csrinru3c2ownkep.onion/forum/_ + [[Userscript] CS.RIN.RU mejorado](https://greasyfork.org/scripts/25713-cs-rin-ru-enhanced/code/CSRINRU%20Enhanced.user.js)) - [Blog](https://write.as/ress/).
-- [GameCopyWorld](https://gamecopyworld.eu) - Proporciona cracks para juegos.
-- [MegaGames](https://megagames.com/) - Igual que GameCopyWorld, en línea desde hace más de 20 años, viejo pero dorado.
 - [GamesFull](https://www.gamesfull.org/) - (ES) - Juegos de ElAmigos y otros lanzamientos de escenas. Mega, GDrive, MediaFire.
+- [GameCopyWorld](https://gamecopyworld.eu) - Proporciona cracks de NoCD para juegos.
+- [Bzinho Games](https://bzinhoneverdies.blogspot.com/) - Lanzamientos de la escena warez.
+- [CS.Rin.RU](https://cs.rin.ru) - Servidores de juegos NoSteam, reempaquetados y modificaciones. (Sitio en TOR: _csrinru3c2ownkep.onion/forum/_ + [[Userscript] CS.RIN.RU mejorado](https://greasyfork.org/scripts/25713-cs-rin-ru-enhanced/code/CSRINRU%20Enhanced.user.js)) - [Blog](https://write.as/ress/).
+- [MegaGames](https://megagames.com/) - Igual que GameCopyWorld, en línea desde hace más de 20 años, viejo pero dorado.
 - [Torreta de juegos](https://gamesturret.ga/) - Prueba juegos a través de servidores de archivos.
 - [Skidrow & Reloaded](https://www.skidrowreloaded.com/) - Sitio web espejo de Fanmade Skidrow & Reloaded.
 - [SpartaGames](https://spartagames.net/category/pc/) - (PT/BR) - Enlaces de torrent y espejos de servidor directos a varios lanzamientos de escenas.
